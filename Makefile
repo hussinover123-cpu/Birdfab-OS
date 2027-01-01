@@ -33,7 +33,6 @@ iso-image: build/kernel.elf
 	  -b boot/limine-bios-cd.bin -no-emul-boot -boot-load-size 4 -boot-info-table \
 	  --efi-boot boot/limine-uefi-cd.bin -efi-boot-part --efi-boot-image \
 	  --protective-msdos-label build/iso -o build/birdfab-os-0.5-x86_64.iso
-	./limine/limine bios-install build/birdfab-os-0.5-x86_64.iso
 
 clean:
 	rm -rf build
